@@ -1,0 +1,1 @@
+New repository to bring life to a stale project. I'm using Go modules to use the latest Hugo version along with PaperMod for theme. These create a minimalist, personal website deployed with DigitalOcean.
