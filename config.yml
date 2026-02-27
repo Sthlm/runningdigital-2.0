@@ -40,7 +40,7 @@ params:
   profileMode:
     enabled: true
     title: David Hroncheck
-    imageUrl: /images/avatar.jpg
+    imageUrl: "/images/avatar.jpg"
     imageWidth: 130
     imageHeight: 130
     subtitle: "A landing page with no hidden CTA. Hello world."
@@ -69,25 +69,23 @@ params:
     # appendFilePath: true # to append file path to Edit link
   assets:
     disableHLJS: true
-  #     favicon: "<link / abs url>"
-  #     favicon16x16: /images/favicon16x16.png
-  #     favicon32x32: /images/favicon32x32.png
-  #     apple_touch_icon: "<link / abs url>"
-  #     safari_pinned_tab: "<link / abs url>"
-
+    favicon: "/favicon.ico"
+    favicon16x16: "/favicon-16x16.png"
+    favicon32x32: "/favicon-32x32.png"
+    apple_touch_icon: "/apple-touch-icon.png"
+  #   safari_pinned_tab: "/safari_pinned_tab. abs url"
   # cover:
-  #     hidden: true # hide everywhere but not in structured data
-  #     hiddenInList: true # hide on list pages and home
-  #     hiddenInSingle: true # hide on single page
-
+  #   hidden: true # hide everywhere but not in structured data
+  #   hiddenInList: true # hide on list pages and home
+  #   hiddenInSingle: true # hide on single page
   # fuseOpts:
-  #     isCaseSensitive: false
-  #     shouldSort: true
-  #     location: 0
-  #     distance: 1000
-  #     threshold: 0.4
-  #     minMatchCharLength: 0
-  #     keys: ["title", "permalink", "summary", "content"]
+  #   isCaseSensitive: false
+  #   shouldSort: true
+  #   location: 0
+  #   distance: 1000
+  #   threshold: 0.4
+  #   minMatchCharLength: 0
+  #   keys: ["title", "permalink", "summary", "content"]
 menu:
   main:
     - name: About

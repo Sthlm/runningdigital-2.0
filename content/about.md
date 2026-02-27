@@ -7,6 +7,7 @@ summary: "about"
 showtoc: false  # Shows table of contents
 ShowReadingTime: false
 ShowBreadCrumbs: false 
+# image: "/images/1500x500-hardwood.jpeg"
 ---
 
 Refer to my X profile for now. A dedicated 'About' page will be here eventually.
