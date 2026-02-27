@@ -27,51 +27,51 @@ params:
   description: "RunningDigital is the personal website of David Hroncheck"
   author: David Hroncheck
   defaultTheme: auto
-  ShowShareButtons: true
-  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowReadingTime: false
   displayFullLangName: false
   ShowPostNavLinks: true
-  ShowBreadCrumbs: true
+  ShowBreadCrumbs: false
   ShowCodeCopyButtons: true
-  ShowRssButtonInSectionTermList: true
+  ShowRssButtonInSectionTermList: false
   ShowAllPagesInArchive: true
   ShowPageNums: true
-  ShowToc: true
+  ShowToc: false
   profileMode:
     enabled: true
     title: David Hroncheck
     imageUrl: /images/avatar.jpg
     imageWidth: 130
     imageHeight: 130
-    subtitle: "Welcome to my page!"
+    subtitle: "A landing page with no hidden CTA. Hello world."
     buttons:
-      - name: Blog
-        url: posts
+      # - name: Blog
+      #   url: posts
   socialIcons:
     - name: X
       title: My X profile
       url: "https://x.com/runningdigital"
-    - name: youtube
-      title: My channel
-      url: "https://youtube.com/@djhsthlm"
+    # - name: youtube
+    #   title: My channel
+    #   url: "https://youtube.com/@djhsthlm"
     - name: signal
       title: Signal chat
       url: "https://signal.me/#eu/KrCKwmhGb_JwpLUeXF8oxDSTV0IMxyGfrCoDUJij2w2ECtj5salP2bd2LXV1cekj"   
-    - name: Discord
-      title: My Discord
-      url: "https://discord.gg/PrSpUyb4"
+    # - name: Discord
+    #   title: My Discord
+    #   url: "https://discord.gg/PrSpUyb4"
     - name: github
       title: GitHub repository for this site 
       url: "https://github.com/Sthlm/runningdigital-2.0"
-  editPost:
-    URL: "https://github.com/Sthlm/runningdigital-2.0"
-    Text: "Suggest Changes" # edit text
-    appendFilePath: true # to append file path to Edit link
+  # editPost:
+    # URL: "https://github.com/Sthlm/runningdigital-2.0"
+    # Text: "Suggest Changes" # edit text
+    # appendFilePath: true # to append file path to Edit link
   assets:
     disableHLJS: true
   #     favicon: "<link / abs url>"
-  #     favicon16x16: "<link / abs url>"
-  #     favicon32x32: "<link / abs url>"
+  #     favicon16x16: /images/favicon16x16.png
+  #     favicon32x32: /images/favicon32x32.png
   #     apple_touch_icon: "<link / abs url>"
   #     safari_pinned_tab: "<link / abs url>"
 
@@ -90,18 +90,21 @@ params:
   #     keys: ["title", "permalink", "summary", "content"]
 menu:
   main:
+    - name: About
+      url: about
+      weight: 0
     - name: Posts
       url: posts/
       weight: 3
-    - name: Archive
-      url: archives
-      weight: 5
-    - name: Search
-      url: search/
-      weight: 10
-    - name: Tags
-      url: tags/
-      weight: 10       
+    # - name: Archive
+    #   url: archives
+    #   weight: 5
+    # - name: Search
+    #   url: search/
+    #   weight: 10
+    # - name: Tags
+    #   url: tags/
+    #   weight: 10       
 outputFormats:
   llms:
     mediaType: "text/plain"
