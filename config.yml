@@ -40,9 +40,9 @@ params:
   profileMode:
     enabled: true
     title: David Hroncheck
-    imageUrl: "/images/avatar.jpg"
-    imageWidth: 130
-    imageHeight: 130
+    imageUrl: "/images/dkrYQ.png"
+    imageWidth: 155
+    imageHeight: 150
     subtitle: "A landing page with no hidden CTA. Hello world."
     buttons:
       # - name: Blog
